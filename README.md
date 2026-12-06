@@ -31,10 +31,17 @@
 - [Siki](https://sikiapp.net/) `Proprietary` - 5chなどの掲示板を閲覧・書き込みできる専用ブラウザー。
 
 ## Webブラウザー
+- [Trivalent](https://github.com/secureblue/Trivalent) - Chromiumベースで、Vanadiumに着想を得たLinux向けのセキュリティ強化型Webブラウザー。脆弱性への耐性を高めるパッチやサンドボックスの強化、不要なデータ収集機能の無効化などを重視している。
 
-- [Helium](https://github.com/imputnet/helium) - オープンソース。Chromiumベースで、広告やトラッキングへの対策を重視したWebブラウザー。
+- [Helium](https://github.com/imputnet/helium) - オープンソース。Chromiumベースで、uBlock Origin標準搭載で広告やトラッキングへの対策やプライバシーを重視したWebブラウザー。
+
+- [Firefox](https://www.mozilla.org/firefox) - Mozillaが開発するGeckoエンジンベースのWebブラウザー。トラッキング防止機能やCookieの分離機能（Total Cookie Protection）を備え、プライバシー保護とカスタマイズ性を重視している。
+
+
+- [Arkenfox](https://github.com/arkenfox/user.js) -Firefox向けのプライバシー・セキュリティ強化設定集（user.js）。トラッキングやブラウザーフィンガープリンティングへの対策、不要な機能やデータ収集の制限などを目的とし、Firefoxを高度にハードニングできる。
+
 - [Tor Browser](https://www.torproject.org/download/) - オープンソース。Torネットワークを利用してWebサイトへアクセスするブラウザー。
-- [GrapheneOS](https://grapheneos.org/) - オープンソース。セキュリティとプライバシーを重視したAndroid向けOS。Linux用アプリではない。
+
 
 ## 学習・メモ・文書管理
 
