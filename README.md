@@ -16,6 +16,9 @@
 
 
 ## 動画・音声・メディア
+- [Grayjay](https://grayjay.app) - マルチプラットフォーム動画アグリゲーター。YouTube、PeerTube、Twitch、Odyseeなど複数の動画サービスをプラグイン経由で統合し、チャンネル登録・動画視聴・ダウンロードを一元管理できる。視聴履歴やプレイリストはローカルに保存され、プライバシーを重視している。※ソースコードは公開されているが、ライセンスはオープンソースライセンスではない。
+- [FreeTube](https://github.com/FreeTubeApp/FreeTube) - YouTubeをプライバシー重視で視聴できるデスクトップ向け動画クライアント。広告なしでの動画再生、Googleアカウント不要のチャンネル登録、再生履歴やプレイリストのローカル保存に対応。SponsorBlockやDeArrowも統合されている。
+- [Stremio](https://www.stremio.com) - 映画・ドラマ・アニメなどの動画コンテンツを一元管理・視聴できるクロスプラットフォーム対応のメディアセンター。アドオン方式を採用しており、複数の動画ソースや字幕サービスを統合できる。
 
 - [VLC media player](https://www.videolan.org/vlc/) - オープンソース。多数の動画・音声形式に対応した定番メディアプレーヤー。
 - [Audacity](https://www.audacityteam.org/) - オープンソース。録音、カット、ノイズ除去、音声編集に対応したソフト。
@@ -52,6 +55,7 @@
 - [Joplin](https://joplinapp.org/) - オープンソース。Markdown対応のメモ・ノートアプリ。タグ、添付ファイル、同期に対応。
 
 ## 本
+- [Suwayomi](https://github.com/Suwayomi/Suwayomi-Server) - Tachiyomi / Mihon互換の拡張機能を利用できるセルフホスト型の漫画サーバー。Webブラウザーから漫画の閲覧・ダウンロード・管理ができ、複数端末からアクセスする。
 - [Calibre](https://calibre-ebook.com/) - オープンソース。電子書籍の管理、形式変換、メタデータ編集、閲覧ができる。
 - [Sigil](https://sigil-ebook.com/) - オープンソース。EPUB形式の電子書籍を作成・編集できる。
 
@@ -67,10 +71,12 @@
 - [LocalSend](https://localsend.org/) - オープンソース。同じネットワーク内の端末間でファイルを送信できる。
 - [KDE Connect](https://kdeconnect.kde.org/) - オープンソース。スマートフォンとPC間でファイル転送、通知同期、クリップボード共有などができる。
 - [Syncthing](https://github.com/syncthing/syncthing) - デバイス間でファイルを直接同期できる分散型ファイル同期ツール。中央サーバーやクラウドストレージを介さず、暗号化された通信によって複数のデバイス間で安全にファイルを共有・同期できる。
+- [Nextcloud](https://github.com/nextcloud/server) - 自分のサーバーやNAS上に構築できるセルフホスト型クラウドストレージ・コラボレーションプラットフォーム。
 
 
-## ダウンロード・P2P
 
+## ダウンロード
+- [SwiftDL](https://github.com/harshsinghsv/swiftdl) - ダウンロードマネージャー。最大32接続による分割ダウンロードと動的な接続再配分に対応し、高速かつ効率的にファイルを取得できる。ダウンロードの一時停止・再開、Torrent・マグネットリンク、YouTubeなどの動画・音声ダウンロード、プレイリスト取得、字幕保存にも対応。ブラウザー拡張機能と連携し、Firefox・Brave・Heliumなどから直接ダウンロードを管理できる。
 - [qBittorrent](https://www.qbittorrent.org/) - オープンソース。広告のないBitTorrentクライアント。RSS、検索、帯域制限などに対応。
 - [Varia](https://github.com/giantpinkrobots/varia) - オープンソース。Aria2を利用したシンプルなダウンロードマネージャー。
 
