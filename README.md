@@ -33,6 +33,15 @@
 - [Fluent Reader](https://hyliu.me/fluent-reader/) - オープンソース。見やすいインターフェースのRSSリーダー。
 - [Siki](https://sikiapp.net/) `Proprietary` - 5chなどの掲示板を閲覧・書き込みできる専用ブラウザー。
 
+## SNS
+
+- [Equicord](https://github.com/Equicord/Equicord) -Discord向けのクライアント改造プロジェクトで、Vencordをベースに多数の独自プラグインやテーマ、カスタマイズ機能を追加している。標準のDiscordでは利用できない便利機能や外観変更に対応し、拡張性を重視している。
+- [AyuGram](https://github.com/AyuGram/AyuGramDesktop) - Telegramベースの非公式クライアントで、既読・オンライン状態・入力中表示を隠すGhost Modeや、削除・編集されたメッセージの履歴保存（Anti-Recall）に対応。テーマ・フォント変更、Streamer Mode、翻訳機能なども備え、プライバシーとカスタマイズ性を重視している。
+
+- [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) - 電話番号・ユーザー名・固定IDを必要としない、プライバシー重視の分散型メッセージングアプリ。エンドツーエンド暗号化、音声・ビデオ通話、グループチャット、ファイル共有に対応し、通信メタデータの保護にも力を入れている。
+
+
+
 ## Webブラウザー
 - [Trivalent](https://github.com/secureblue/Trivalent) - Chromiumベースで、Vanadiumに着想を得たLinux向けのセキュリティ強化型Webブラウザー。脆弱性への耐性を高めるパッチやサンドボックスの強化、不要なデータ収集機能の無効化などを重視している。
 
