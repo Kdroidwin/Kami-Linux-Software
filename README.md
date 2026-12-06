@@ -103,9 +103,24 @@
 
 - [Betterbird](https://www.betterbird.eu/) - オープンソース。Mozilla Thunderbirdをベースに、検索やメール表示などを改善したメールクライアント。
 
+## 画像動画編集
+
+以下の4つをまとめるなら、こんな形式。
+
+- [GIMP](https://www.gimp.org) - Photoshopの代替となる高機能画像編集ソフト。レイヤー、マスク、画像合成、写真加工などに対応。
+- [Krita](https://krita.org) - イラスト・デジタルペイントに特化した画像制作ソフト。豊富なブラシ、レイヤー、アニメーション機能を備える。
+- [Kdenlive](https://kdenlive.org) - マルチトラック編集に対応した高機能動画編集ソフト。エフェクト、字幕、色補正、トランジションなどを備える。
+- [FilmCraft](https://github.com/storytold/filmcraft) - AIを活用して開発されたPremiere Pro代替のタイムライン型動画編集ソフト。
+
+
+
+
+
 ## ツール
 
 - [CopyClip](https://github.com/Walkercito/CopyClip) - オープンソース。軽量なクリップボード履歴管理ソフト。
+- [NormCap](https://github.com/dynobo/normcap) - OCRスクリーンキャプチャツール。画面上の任意の範囲を選択するだけで文字を認識し、結果をクリップボードに自動コピーできる。
+
 
 ## その他
 
