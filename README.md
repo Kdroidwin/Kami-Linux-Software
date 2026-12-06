@@ -43,11 +43,15 @@
 - [Tor Browser](https://www.torproject.org/download/) - オープンソース。Torネットワークを利用してWebサイトへアクセスするブラウザー。
 
 
-## 学習・メモ・文書管理
+## 学習・文書管理
 
 - [Anki](https://apps.ankiweb.net/) - オープンソース。フラッシュカード方式の暗記・学習アプリ。AnkiWebによる同期にも対応。
-- [Joplin](https://joplinapp.org/) - オープンソース。Markdown対応のメモ・ノートアプリ。タグ、添付ファイル、同期に対応。
 - [Zotero](https://www.zotero.org/) - オープンソース。論文やWeb資料の収集、引用管理、参考文献リストの作成に使える。
+
+## メモ
+- [Joplin](https://joplinapp.org/) - オープンソース。Markdown対応のメモ・ノートアプリ。タグ、添付ファイル、同期に対応。
+
+## 本
 - [Calibre](https://calibre-ebook.com/) - オープンソース。電子書籍の管理、形式変換、メタデータ編集、閲覧ができる。
 - [Sigil](https://sigil-ebook.com/) - オープンソース。EPUB形式の電子書籍を作成・編集できる。
 
@@ -62,6 +66,7 @@
 - [PeaZip](https://peazip.github.io/) - オープンソース。7z、ZIP、TAR、RARなど多数の圧縮形式に対応した圧縮・展開ソフト。
 - [LocalSend](https://localsend.org/) - オープンソース。同じネットワーク内の端末間でファイルを送信できる。
 - [KDE Connect](https://kdeconnect.kde.org/) - オープンソース。スマートフォンとPC間でファイル転送、通知同期、クリップボード共有などができる。
+- [Syncthing](https://github.com/syncthing/syncthing) - デバイス間でファイルを直接同期できる分散型ファイル同期ツール。中央サーバーやクラウドストレージを介さず、暗号化された通信によって複数のデバイス間で安全にファイルを共有・同期できる。
 
 
 ## ダウンロード・P2P
@@ -77,7 +82,7 @@
 - [KeePassXC](https://keepassxc.org/) - オープンソース。ローカルでパスワードを管理できるパスワードマネージャー。
 - [GnuPG](https://gnupg.org/) - オープンソース。ファイルの暗号化や電子署名に使えるコマンドラインツール。
 - [Portmaster](https://safing.io/) - オープンソース。アプリごとの通信制御、トラッカーや広告のブロックに対応。
-- [Tor Browser](https://www.torproject.org/download/) - オープンソース。Tor経由で通信し、アクセス元を隠してWeb閲覧できる。
+
 
 ## メール
 
@@ -103,7 +108,7 @@
 - [CDEmu](https://cdemu.sourceforge.io/legacy/) - オープンソース。ISOなどのディスクイメージを仮想ドライブとしてマウントできるWindows向けソフト。
 
 ## 開発・プログラミング
-
+- [OpenCode](https://github.com/anomalyco/opencode) - ターミナルやデスクトップ、IDE上で利用できるAIコーディングエージェント。複数のAIモデルやプロバイダーに対応し、コードの生成・編集・デバッグなどの開発作業を支援する。
 - [Codex](https://openai.com/codex/) `Proprietary` - コード生成やコード編集を支援するAI開発ツール。
 - [VSCodium](https://vscodium.com/) - Visual Studio Codeをベースに、Microsoft独自のテレメトリなどを除いたビルド。
 - [Emacs](https://www.gnu.org/software/emacs/) - オープンソース。拡張性が高く、エディターや開発環境として利用できる。
