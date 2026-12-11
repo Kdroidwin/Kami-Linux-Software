@@ -15,16 +15,20 @@
 
 
 
-## 動画・音声・メディア
+## 動画
 - [Grayjay](https://grayjay.app) - マルチプラットフォーム動画アグリゲーター。YouTube、PeerTube、Twitch、Odyseeなど複数の動画サービスをプラグイン経由で統合し、チャンネル登録・動画視聴・ダウンロードを一元管理できる。視聴履歴やプレイリストはローカルに保存され、プライバシーを重視している。※ソースコードは公開されているが、ライセンスはオープンソースライセンスではない。
 - [FreeTube](https://github.com/FreeTubeApp/FreeTube) - YouTubeをプライバシー重視で視聴できるデスクトップ向け動画クライアント。広告なしでの動画再生、Googleアカウント不要のチャンネル登録、再生履歴やプレイリストのローカル保存に対応。SponsorBlockやDeArrowも統合されている。
 - [Stremio](https://www.stremio.com) - 映画・ドラマ・アニメなどの動画コンテンツを一元管理・視聴できるクロスプラットフォーム対応のメディアセンター。アドオン方式を採用しており、複数の動画ソースや字幕サービスを統合できる。
 
 - [VLC media player](https://www.videolan.org/vlc/) - オープンソース。多数の動画・音声形式に対応した定番メディアプレーヤー。
 
-- [LilyPond](https://lilypond.org/) - オープンソース。テキストで楽譜を記述し、美しい楽譜を生成できるソフト。
+## 音楽
 
-## RSS・ニュース・掲示板
+- [BitChord Desktop Revived](https://github.com/LoserDenji/Bitchord-Desktop-Revived) - YouTube Musicに対応したデスクトップ向け音楽プレーヤー。Apple Music風の洗練されたUIで、歌詞表示、プレイリスト管理、イコライザー、ローカル音楽再生などの機能を備ええいる。
+
+
+
+## RSS
 
 - [Liferea](https://lzone.de/liferea/) - オープンソース。Linux向けのRSSフィードリーダー。
 - [NewsFlash](https://gitlab.com/news-flash/news_flash_gtk) - オープンソース。GNOME向けのRSSリーダー。
@@ -112,7 +116,7 @@
 - [Audacity](https://www.audacityteam.org/) - オープンソース。録音、カット、ノイズ除去、音声編集に対応したソフト。
 - [Shotcut](https://shotcut.org/) - オープンソース。動画のカット、編集、エンコードに対応した動画編集ソフト。
 
-
+- [LilyPond](https://lilypond.org/) - オープンソース。テキストで楽譜を記述し、美しい楽譜を生成できるソフト。
 
 
 ## ツール
