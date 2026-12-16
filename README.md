@@ -62,9 +62,9 @@
 - [Anki](https://apps.ankiweb.net/) - オープンソース。フラッシュカード方式の暗記・学習アプリ。AnkiWebによる同期にも対応。
 - [Zotero](https://www.zotero.org/) - オープンソース。論文やWeb資料の収集、引用管理、参考文献リストの作成に使える。
 
-## メモ
+## メモ、記録
 - [Joplin](https://joplinapp.org/) - オープンソース。Markdown対応のメモ・ノートアプリ。タグ、添付ファイル、同期に対応。
-
+- [VNSRB](https://github.com/Kdroidwin/VNSRB/) - ノベルゲー管理 記録
 ## 本
 - [Suwayomi](https://github.com/Suwayomi/Suwayomi-Server) - Tachiyomi / Mihon互換の拡張機能を利用できるセルフホスト型の漫画サーバー。Webブラウザーから漫画の閲覧・ダウンロード・管理ができ、複数端末からアクセスする。
 - [Calibre](https://calibre-ebook.com/) - オープンソース。電子書籍の管理、形式変換、メタデータ編集、閲覧ができる。
