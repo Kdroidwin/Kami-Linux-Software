@@ -118,6 +118,14 @@ Linuxでファイルの分類・重複削除・一括リネーム・整理に便
 
 - [Ferroxide](https://github.com/acheong08/ferroxide) - Hydroxideの派生版。Proton MailをThunderbirdなどのIMAP/SMTP対応メーラーに接続する非公式ブリッジ。無料アカウントにも対応。IMAP/SMTPに加えてCardDAV・CalDAVにも対応。自己責任
 
+
+## Office
+
+- [LibreOffice](https://www.libreoffice.org) - 総合Office。Word・Excel・PowerPoint互換。定番。
+- [ONLYOFFICE](https://www.onlyoffice.com) - MS Officeとの互換性が高い。UIもMicrosoft Officeに近い。
+
+
+
 ## 動画画像編集
 
 
@@ -127,7 +135,13 @@ Linuxでファイルの分類・重複削除・一括リネーム・整理に便
 - [FilmCraft](https://github.com/storytold/filmcraft) - AIを活用して開発されたPremiere Pro代替のタイムライン型動画編集ソフト。
 - [Audacity](https://www.audacityteam.org/) - オープンソース。録音、カット、ノイズ除去、音声編集に対応したソフト。
 - [Shotcut](https://shotcut.org/) - オープンソース。動画のカット、編集、エンコードに対応した動画編集ソフト。
+探しているのは、おそらく複数の超解像エンジンを切り替えられるGUIですね。
 
+- [Waifu2x-Upscaler](https://github.com/Moebytes/Waifu2x-Upscaler) - Waifu2x、Real-ESRGAN、Real-CUGAN、Anime4K対応。画像・動画・GIF・PDFの高画質化が可能。
+
+- [RePicturer](https://github.com/Valdraath/repicturer) - 16種類のAIモデルを搭載。Waifu2x、Real-CUGAN、Real-ESRGAN対応。
+
+ 
 - [LilyPond](https://lilypond.org/) - オープンソース。テキストで楽譜を記述し、美しい楽譜を生成できるソフト。
 
 ## 録音系
