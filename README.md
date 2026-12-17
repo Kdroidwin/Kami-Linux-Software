@@ -43,6 +43,7 @@
 
 - [SimpleX Chat](https://github.com/simplex-chat/simplex-chat) - 電話番号・ユーザー名・固定IDを必要としない、プライバシー重視の分散型メッセージングアプリ。エンドツーエンド暗号化、音声・ビデオ通話、グループチャット、ファイル共有に対応し、通信メタデータの保護にも力を入れている。
 - [Siki](https://sikiapp.net/) `Proprietary` - 5chなどの掲示板を閲覧・書き込みできる専用ブラウザー。
+- [Vyline](https://github.com/nezumi0627/vyline) - LINEの非公式クライアント。トーク管理、複数アカウントに対応。
 
 ## Webブラウザー
 - [Trivalent](https://github.com/secureblue/Trivalent) - Chromiumベースで、Vanadiumに着想を得たLinux向けのセキュリティ強化型Webブラウザー。脆弱性への耐性を高めるパッチやサンドボックスの強化、不要なデータ収集機能の無効化などを重視している。
@@ -75,6 +76,7 @@
 - [scrcpy](https://github.com/Genymobile/scrcpy) - オープンソース。Android端末の画面をPCに表示し、キーボードやマウスで操作できる。
 - [Packet](https://github.com/nozwock/packet) - Android標準のQuick Shareを利用して、LinuxとAndroid間でファイルを送受信できる。Bluetoothと同じWi-Fiネットワークが必要。
 - [Apktool](https://github.com/iBotPeaches/Apktool) - オープンソース。APKファイルの解析・再構築に使える開発者向けツール。
+- [APK Studio](https://github.com/vaibhavpandeyvpz/apkstudio) - Android APKの逆コンパイル・編集・再コンパイルができるGUIツール。
 
 ## ファイル管理・圧縮・転送
 
@@ -83,6 +85,14 @@
 - [KDE Connect](https://kdeconnect.kde.org/) - オープンソース。スマートフォンとPC間でファイル転送、通知同期、クリップボード共有などができる。
 - [Syncthing](https://github.com/syncthing/syncthing) - デバイス間でファイルを直接同期できる分散型ファイル同期ツール。中央サーバーやクラウドストレージを介さず、暗号化された通信によって複数のデバイス間で安全にファイルを共有・同期できる。
 - [Nextcloud](https://github.com/nextcloud/server) - 自分のサーバーやNAS上に構築できるセルフホスト型クラウドストレージ・コラボレーションプラットフォーム。
+Linuxでファイルの分類・重複削除・一括リネーム・整理に便利なツールです。
+
+- [Czkawka](https://github.com/qarmin/czkawka) - 重複ファイル、類似画像、不要ファイルを高速検索・削除。
+- [KRename](https://github.com/KDE/krename) - 大量のファイルを規則に沿って一括リネーム。
+- [jdupes](https://github.com/jbruchon/jdupes) - 重複ファイルを高速検索・削除。
+- [DigiKam](https://www.digikam.org/) - 写真・画像をタグ、アルバム、撮影日時で管理。
+- [DropIt](https://www.dropitproject.com/) - ファイルの種類や条件に応じて自動振り分け。
+
 
 
 
@@ -106,7 +116,9 @@
 
 - [Betterbird](https://www.betterbird.eu/) - オープンソース。Mozilla Thunderbirdをベースに、検索やメール表示などを改善したメールクライアント。
 
-## 画像動画編集
+- [Ferroxide](https://github.com/acheong08/ferroxide) - Hydroxideの派生版。Proton MailをThunderbirdなどのIMAP/SMTP対応メーラーに接続する非公式ブリッジ。無料アカウントにも対応。IMAP/SMTPに加えてCardDAV・CalDAVにも対応。自己責任
+
+## 動画画像編集
 
 
 - [GIMP](https://www.gimp.org) - Photoshopの代替となる高機能画像編集ソフト。レイヤー、マスク、画像合成、写真加工などに対応。
@@ -118,6 +130,8 @@
 
 - [LilyPond](https://lilypond.org/) - オープンソース。テキストで楽譜を記述し、美しい楽譜を生成できるソフト。
 
+## 録音系
+- [Buzz](https://github.com/chidiwilliams/buzz) - Whisperをローカル実行できるGUI文字起こしソフト。完全オフライン対応。
 
 ## ツール
 
